@@ -1,4 +1,4 @@
-# VerifyEverything-Finance (Private Staging)
+# VerifyEverything-Finance
 
 A CI-validated, primary-source financial ledger tracking off-balance-sheet AI infrastructure commitments, circular financing flows, credit market stress, GPU-backed private credit, and prudential regulatory warnings.
 
