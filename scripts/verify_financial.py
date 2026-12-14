@@ -22,6 +22,14 @@ PRIMARY_DOMAINS = {
     "ecb.europa.eu",
     "eba.europa.eu",
     "investors.axecompute.com",
+    "apollo.com",
+    "investor.oracle.com",
+    "s205.q4cdn.com",
+    "assets.claude.com",
+    "openai.com",
+    "cisa.gov",
+    "longtermresilience.org",
+    "transluce.org",
 }
 
 TIER1_WIRE_DOMAINS = {
@@ -58,10 +66,10 @@ SCHEMAS = {
             "commitment_type": {
                 "uncommenced_lease", "take_or_pay", "residual_value_guarantee",
                 "supply_obligation", "excess_capacity_backstop",
-                "combined_commitments_and_guarantees",
+                "combined_commitments_and_guarantees", "rpo_backlog",
             },
             "accounting_treatment": {"on_balance_sheet", "off_balance_sheet_footnote"},
-            "filing_type": {"10-K", "10-Q", "8-K", "S-1/A", "Fed_FSR"},
+            "filing_type": {"10-K", "10-Q", "8-K", "S-1/A", "Fed_FSR", "Earnings_Release"},
             "source_tier": SOURCE_TIERS,
             "verification_status": {"verified_primary", "verified_regulator"},
         },
@@ -99,6 +107,7 @@ SCHEMAS = {
             "metric_type": {
                 "bond_yield_pct", "spread_widening_bps",
                 "underwriting_pullback_usd_b", "rating_outlook_change",
+                "interest_to_operating_income_ratio",
             },
             "source_tier": SOURCE_TIERS,
         },
@@ -140,6 +149,7 @@ SCHEMAS = {
             "risk_category": {
                 "systemic_debt", "third_party_vendor_risk",
                 "circular_financing", "capital_requirements",
+                "operational_liability",
             },
             "source_tier": SOURCE_TIERS,
         },
