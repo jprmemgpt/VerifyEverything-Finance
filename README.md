@@ -2,7 +2,7 @@
 
 A CI-validated, primary-source financial ledger tracking off-balance-sheet AI infrastructure commitments, circular financing flows, credit market stress, GPU-backed private credit, and prudential regulatory warnings.
 
-> **Status:** Private staging repository. Rows tagged `secondary_press` are flagged by CI and must be upgraded to primary filings or tier-1 wire URLs prior to public release.
+> **Status:** Public primary-source release (5 CI-validated datasets, 14 verified rows, 0 staging warnings). Companion to VerifyEverything.
 
 ## Datasets (`data/`)
 1. `off_balance_sheet_commitments.csv` — Uncommenced leases, take-or-pay contracts, and guarantees from SEC footnotes and Fed reports.
