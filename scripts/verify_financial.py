@@ -30,6 +30,8 @@ PRIMARY_DOMAINS = {
     "cisa.gov",
     "longtermresilience.org",
     "transluce.org",
+    "riag.ri.gov",
+    "allstateinvestors.com",
 }
 
 TIER1_WIRE_DOMAINS = {
@@ -66,7 +68,7 @@ SCHEMAS = {
             "commitment_type": {
                 "uncommenced_lease", "take_or_pay", "residual_value_guarantee",
                 "supply_obligation", "excess_capacity_backstop",
-                "combined_commitments_and_guarantees", "rpo_backlog",
+                "combined_commitments_and_guarantees", "rpo_backlog", "refundable_prepayment",
             },
             "accounting_treatment": {"on_balance_sheet", "off_balance_sheet_footnote"},
             "filing_type": {"10-K", "10-Q", "8-K", "S-1/A", "Fed_FSR", "Earnings_Release"},
