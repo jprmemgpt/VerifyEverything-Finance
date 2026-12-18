@@ -30,6 +30,7 @@ PRIMARY_DOMAINS = {
     "assets.claude.com",
     "openai.com",
     "cisa.gov",
+    "nj.gov",
     "longtermresilience.org",
     "transluce.org",
     "riag.ri.gov",
