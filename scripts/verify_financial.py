@@ -31,6 +31,8 @@ PRIMARY_DOMAINS = {
     "openai.com",
     "cisa.gov",
     "nj.gov",
+    "virginia.gov",
+    "federalregister.gov",
     "longtermresilience.org",
     "transluce.org",
     "riag.ri.gov",
