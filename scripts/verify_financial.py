@@ -33,6 +33,7 @@ PRIMARY_DOMAINS = {
     "nj.gov",
     "nist.gov",
     "microsoft.com",
+    "ntt.com",
     "ftc.gov",
     "anthropic.com",
     "autoriteitpersoonsgegevens.nl",
