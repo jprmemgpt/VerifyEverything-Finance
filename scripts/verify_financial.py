@@ -31,6 +31,7 @@ PRIMARY_DOMAINS = {
     "assets.claude.com",
     "openai.com",
     "cisa.gov",
+    "dfs.ny.gov",
     "nj.gov",
     "nist.gov",
     "microsoft.com",
