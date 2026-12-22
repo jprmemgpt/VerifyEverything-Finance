@@ -40,6 +40,8 @@ PRIMARY_DOMAINS = {
     "ntt.com",
     "ftc.gov",
     "anthropic.com",
+    "alignment.anthropic.com",
+    "metr.org",
     "autoriteitpersoonsgegevens.nl",
     "virginia.gov",
     "federalregister.gov",
