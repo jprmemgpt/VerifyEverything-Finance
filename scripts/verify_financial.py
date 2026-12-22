@@ -20,6 +20,7 @@ PRIMARY_DOMAINS = {
     "fitchratings.com",
     "imf.org",
     "ecb.europa.eu",
+    "boj.or.jp",
     "curia.europa.eu",
     "banking.senate.gov",
     "eba.europa.eu",
