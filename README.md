@@ -31,3 +31,14 @@ python3 scripts/verify_financial.py
 
 ## License
 Licensed under [CC-BY-4.0](LICENSE).
+## Observable Structural Indicators & Falsification Criteria
+
+All CSV datasets in this repository contain dated, primary-source filings only (SEC EDGAR, central banks, rating agencies, financial/cyber regulators, and official technical disclosures). To evaluate whether AI infrastructure credit and third-party operational liability remain self-sustaining under tighter sovereign rates, ongoing updates track both confirming and falsifying primary evidence:
+
+- **Indicators of credit, guarantee, or underwriting strain (primary filings only):**
+  - Neocloud and infrastructure borrowers reporting net interest expense exceeding GAAP operating income (baseline: CoreWeave Q3 2026 Form 10-Q showing $846M Q3 / $2.022B 9M net interest expense vs. $207M Q3 / $14M 9M operating income).
+  - Rating-agency actions, covenant waivers, debt restructurings, or partner credit-support leverage triggers (baseline: S&P Global Dec 22, 2026 downgrade of NVIDIA Corp. to AA- / Negative Outlook citing a 1.5x adjusted debt/EBITDA trigger on partner/customer credit support, alongside Broadcom's $42.0B Note Purchase Agreement and the $26.0B seven-supplier Class N IPO placement).
+  - Cyber-insurance exclusions for autonomous AI agents, or SEC Form 8-K/10-Q disclosures of AI-related operational losses, third-party API breaches, or enterprise migration away from high-cost cloud APIs toward lower-cost or local architectures.
+- **Falsification / counter-evidence tracked equally:**
+  - Audited GAAP operating income and operating cash flow covering debt service and capital commitments without supplier coupon subsidies or balance-sheet backstops.
+  - Rating-outlook stabilization, spread tightening on AI infrastructure issuers, and sustained enterprise margin expansion documented in SEC 10-K/10-Q filings.
