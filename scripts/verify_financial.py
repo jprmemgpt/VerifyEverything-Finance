@@ -18,6 +18,7 @@ PRIMARY_DOMAINS = {
     "sec.gov",
     "federalreserve.gov",
     "fitchratings.com",
+    "spglobal.com",
     "imf.org",
     "ecb.europa.eu",
     "boj.or.jp",
