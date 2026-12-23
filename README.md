@@ -42,3 +42,5 @@ All CSV datasets in this repository contain dated, primary-source filings only (
 - **Falsification / counter-evidence tracked equally:**
   - Audited GAAP operating income and operating cash flow covering debt service and capital commitments without supplier coupon subsidies or balance-sheet backstops.
   - Rating-outlook stabilization, spread tightening on AI infrastructure issuers, and sustained enterprise margin expansion documented in SEC 10-K/10-Q filings.
+- **Market-structure & disclosure integrity check (distinguishing organic ROI from captive concentration):**
+  - Margin expansion or lower reported credit stress is evaluated alongside primary disclosures of market concentration, supplier-financed demand, and audit/reporting transparency—tracking whether improved financials reflect competitive enterprise adoption or rely on governance lock-ins, circular vendor equity/debt commitments, or reduced public/regulatory disclosure.
