@@ -17,6 +17,7 @@ DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 PRIMARY_DOMAINS = {
     "sec.gov",
     "federalreserve.gov",
+    "justice.gov",
     "ec.europa.eu",
     "bea.gov",
     "fitchratings.com",
